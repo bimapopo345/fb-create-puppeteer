@@ -1,0 +1,23 @@
+{
+  "name": "mobile-facebook-bot",
+  "version": "1.0.0",
+  "description": "Bot Puppeteer untuk emulasi perangkat mobile dengan sesi persistent",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js --headless=false --slowMo=100",
+    "test": "node src/index.js --device=iPhone12 --baseUrl=https://mbasic.facebook.com --retries=3"
+  },
+  "keywords": ["puppeteer", "mobile", "facebook", "bot", "automation"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.5.2",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "winston": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

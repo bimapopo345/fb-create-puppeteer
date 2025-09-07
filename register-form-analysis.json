@@ -1,0 +1,66 @@
+{
+  "pageInfo": {
+    "title": "Bergabung dengan Facebook",
+    "url": "https://mbasic.facebook.com/r.php",
+    "hasRegisterKeywords": false,
+    "pageText": "Facebook"
+  },
+  "forms": [],
+  "allInputs": [],
+  "buttons": [
+    {
+      "index": 0,
+      "type": "submit",
+      "name": "",
+      "id": "u_0_7_gF",
+      "className": "cancelButton btn btnD bgb mfss touchable",
+      "value": "Batalkan",
+      "text": "Batalkan",
+      "disabled": false,
+      "onclick": null
+    },
+    {
+      "index": 1,
+      "type": "submit",
+      "name": "",
+      "id": "u_0_8_VV",
+      "className": "backButton btn btnI bgb mfss touchable iconOnly",
+      "value": "Kembali",
+      "text": "Kembali",
+      "disabled": false,
+      "onclick": null
+    }
+  ],
+  "links": [],
+  "scripts": [
+    {
+      "index": 0,
+      "content": "\"use strict\";window.MPageLoadClientMetrics=function(){var a=+new Date(),b={prelude_onload:[\"jewels_visible\",\"first_paint\",\"visibility_change\",\"tti\"],nav_started:[\"first_paint\",\"visibility_change\",\"prelude_onload\"],first_paint:[\"jewels_visible\",\"visibility_change\",\"prelude_onload\"],jewels_visible:[\"tti\",\"visibility_change\",\"navigation\",\"prelude_onload\"],tti:[\"e2e\",\"visibility_change\",\"navigation\"]},c=3,d=3,e=\"nav_started\",f=!0,g=\"\",h=\"\",i=1,j=\"\",k=\"\",l=\"\",m=\"\",n=function(){},o=!0,p=null,q=!1,r=!1...",
+      "src": ""
+    },
+    {
+      "index": 2,
+      "content": "__DEV__=0;;\n\n_btldr={};;\n\n(function(){function a(a){return a.parentElement!==document.body&&a.parentElement!==document.head}function b(a){return a.nodeName===\"SCRIPT\"||a.nodeName===\"LINK\"&&((a=c(a))==null?void 0:a.asyncCss)}function c(a){return!(a.dataset instanceof window.DOMStringMap)?null:a.dataset}function d(d){var e;try{if(d.nodeType!==Node.ELEMENT_NODE)return}catch(a){return}if(a(d)||!b(d))return;var f=(e=c(d))==null?void 0:e.bootloaderHash;if(f!=null&&f!==\"\"){var g=null,h=function(){windo...",
+      "src": ""
+    },
+    {
+      "index": 16,
+      "content": "\"use strict\";window.WebBloksClientLogger=function(){var a={},b=\"\",c=!1,d=null,e=null,f=[],g=window.performance||window.msPerformance||window.webkitPerformance||{},h=window.location.origin||window.location.protocol+\"//\"+window.location.hostname+(window.location.port&&\":\"+window.location.port),i={init:k,logEvent:l,origin:h,runPostConsentLogs:m,getIsConsented:j,lid:\"\",tokenName:\"\",token:\"\",sprinkleParamName:\"\",sprinkleValue:\"\",uri:\"\",tracePolicy:\"\",bloksAppId:\"\"};function j(){return c}function k(f)...",
+      "src": ""
+    },
+    {
+      "index": 29,
+      "content": "requireLazy([\"__bigPipe\"],(function(bigPipe){bigPipe.onPageletArrive({displayResources:[\"gAPS9kG\",\"5lxcifW\",\"ysGvdso\",\"twXnTCu\",\"zLQaNdg\",\"8Rq5kp2\",\"z3hBw8h\",\"tADNV/7\",\"UmhY4qq\",\"N5iOgIK\",\"IfFc0rO\",\"TsMfpTo\",\"FYKC0MQ\"],id:\"first_response\",phase:0,last_in_phase:true,all_phases:[63,1],jsmods:{define:[[\"cr:310\",[\"MRun\"],{__rc:[\"MRun\",null]},-1],[\"cr:686\",[],{__rc:[null,null]},-1],[\"cr:734\",[],{__rc:[null,null]},-1],[\"cr:755\",[\"warningMSite\"],{__rc:[\"warningMSite\",null]},-1],[\"cr:1042\",[\"MXAsyncRequ...",
+      "src": ""
+    },
+    {
+      "index": 32,
+      "content": "requireLazy([\"__bigPipe\"],(function(bigPipe){bigPipe.onPageletArrive({displayResources:[\"gAPS9kG\",\"5lxcifW\",\"ysGvdso\",\"twXnTCu\",\"zLQaNdg\",\"8Rq5kp2\",\"z3hBw8h\",\"tADNV/7\",\"UmhY4qq\",\"N5iOgIK\",\"IfFc0rO\",\"TsMfpTo\"],content:{\"823f26de-f5b0-4a06-80c8-43a5435564fe\":{container_id:\"u_0_f_Mb\"}},id:\"823f26de-f5b0-4a06-80c8-43a5435564fe\",phase:1,last_in_phase:true,last_pagelet:true,all_phases:[63,1],tti_phase:1,jsmods:{require:[[\"StartFBWebBloks\",\"startFBWebBloks\",[],[{payload:{layout:{bloks_payload:{ft:{\"17r...",
+      "src": ""
+    }
+  ],
+  "hiddenFields": [],
+  "validationRules": {},
+  "csrfTokens": [],
+  "formStructure": {}
+}
